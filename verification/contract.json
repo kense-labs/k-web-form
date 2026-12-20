@@ -1,0 +1,8 @@
+{
+  "scope": "application/x-www-form-urlencoded 表单解析与字段上限保护：+ 与 %XX 解码、空键拒绝及单字段查找。",
+  "domain": "空表单、多字段、编码字符、非法百分号转义及最大字段数边界。",
+  "mutant": [
+    "fields >= max_fields",
+    "fields > max_fields"
+  ]
+}
