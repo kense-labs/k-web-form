@@ -1,6 +1,6 @@
 # k-web-form
 
-K0454 · 表单映射 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0454 · 表单映射 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 application/x-www-form-urlencoded 表单解析与字段上限保护：+ 与 %XX 解码、空键拒绝及单字段查找。
 
@@ -11,7 +11,7 @@ application/x-www-form-urlencoded 表单解析与字段上限保护：+ 与 %XX 
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import web_form;`：
 
 ```sh
-k add kense-labs/k-web-form --version "^0.1.0"
+k add kense-labs/k-web-form --version "^0.1.1"
 k lock
 k audit
 ```
