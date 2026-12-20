@@ -1,4 +1,4 @@
-namespace core;
+namespace web_form_core;
 import std;
 
 fn hex_v(b: u8) -> i64 {

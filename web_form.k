@@ -1,6 +1,6 @@
 namespace web_form;
 import std;
-import .internal.core;
+import .internal.web_form_core;
 
 struct FormResult {
     ok:           bool = false,
@@ -52,7 +52,7 @@ fn parse_form(
                 }
                 var dk: u8[>..] = [];
                 var dv: u8[>..] = [];
-                if !core::url_decode(rk, dk) || !core::url_decode(rv, dv) {
+                if !web_form_core::url_decode(rk, dk) || !web_form_core::url_decode(rv, dv) {
                     return FormResult { ok: false, rc: 3, .. };
                 }
                 if lookup_key.len > 0 && dk[..] == lookup_key {
