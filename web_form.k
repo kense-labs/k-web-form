@@ -9,7 +9,7 @@ struct FormResult {
     found_target: bool = false,
 }
 
-fn form_diagnostic(rc: i64) -> const u8[:] {
+inline fn form_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_max_fields"; }
     if rc == 2 { return "form_field_limit_exceeded"; }
@@ -38,7 +38,7 @@ fn parse_form(
 
     for i in 0..body.len + 1 {
         if i == body.len || body[i] == 38 {
-            let seg = body[start..i];
+            let seg = web_form_core::_k_sub(body[..], start, i);
             if seg.len > 0 {
                 if fields >= max_fields {
                     return FormResult { ok: false, rc: 2, .. };
